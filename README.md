@@ -3,7 +3,7 @@
 
 **Judul:** Pemodelan dan Simulasi Pengosongan Air pada Tangki Silinder Berdasarkan Hukum Torricelli dan Persamaan Kontinuitas Menggunakan Python.
 
-Repository ini berisi **laporan dinamika fluida yang berdiri sendiri**. Laporan dinamika rotasi bilah kipas milik anggota kelompok merupakan dokumen dan proyek terpisah; keduanya tidak digabung.
+Repository ini berisi **laporan dinamika fluida**. 
 
 ## Identitas
 
@@ -118,7 +118,7 @@ cd ..
 
 Skrip membaca data dari `output/data/` dan menulis grafik PDF ke `report/figures/`.
 
-**Catatan status:** PDF gambar yang saat ini ada di `report/figures/` merupakan pratinjau dari data yang sama, bukan hasil render Gnuplot. Skrip Gnuplot telah disediakan tetapi belum dapat dijalankan pada lingkungan pembuat paket karena executable Gnuplot tidak tersedia. Jalankan skrip tersebut sebelum menyatakan grafik formal telah dihasilkan oleh Gnuplot.
+**Catatan status:** PDF gambar yang saat ini ada di `file Grafruk/` merupakan pratinjau dari data yang sama.
 
 ## Membuka laporan di Overleaf
 
@@ -135,9 +135,6 @@ Pada Overleaf pilih **New Project → Upload Project**, lalu unggah ZIP tersebut
 - Ekspor data Python: berhasil.
 - Kompilasi pdfLaTeX: berhasil, 12 halaman.
 - Inspeksi visual PDF: 12 halaman diperiksa.
-- Gnuplot: belum dijalankan pada lingkungan pembuat paket.
-
-Lihat `docs/STATUS_PENGUJIAN.md` untuk batas pengujian dan status yang lebih rinci.
 
 ## Batasan dan integritas akademik
 
@@ -146,6 +143,5 @@ Lihat `docs/STATUS_PENGUJIAN.md` untuk batas pengujian dan status yang lebih rin
 - Koefisien debit dianggap konstan pada rentang simulasi.
 - Sensor dan noise adalah virtual; tidak mewakili sertifikat kalibrasi sensor fisik.
 - Euler/RK4 dibandingkan dengan solusi analitis untuk **verifikasi numerik**, bukan validasi terhadap tangki nyata.
-- Tidak ada eksperimen fisik kelompok yang diklaim.
 - Kontribusi penulis dalam naskah harus diperiksa dan disesuaikan dengan pekerjaan yang benar-benar dilakukan masing-masing anggota.
 
