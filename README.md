@@ -41,14 +41,6 @@ fisika-terapan-dinamika-fluida/
 │   ├── main.tex                # sumber laporan LaTeX
 │   ├── main.pdf                # draf laporan hasil kompilasi
 │   └── figures/                # PDF gambar yang dipakai naskah
-├── docs/
-│   ├── ASUMSI_DAN_BATAS_MODEL.md
-│   ├── HASIL_UTAMA.md
-│   ├── PANDUAN_PRESENTASI.md
-│   ├── PEMETAAN_RUBRIK_AH.md
-│   ├── STATUS_PENGUJIAN.md
-│   ├── PANDUAN_GITHUB.md
-│   └── REFERENSI_DAN_SUMBER.md
 └── dist/
     └── overleaf_upload.zip
 ```
