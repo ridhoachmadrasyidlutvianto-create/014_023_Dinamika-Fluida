@@ -9,6 +9,7 @@ Repository ini berisi **laporan dinamika fluida yang berdiri sendiri**. Laporan 
 
 - Ridho Achmad Rasyid Lutvianto — NRP 2042261014
 - Adit Darma Rezky Yulianto — NRP 2042261023
+- Kelas : C
 - Dosen pengampu: Ahmad Radhy, S.Si., M.Si.
 - Mata kuliah: Fisika Terapan
 - Departemen Teknik Instrumentasi, Fakultas Vokasi, Institut Teknologi Sepuluh Nopember
