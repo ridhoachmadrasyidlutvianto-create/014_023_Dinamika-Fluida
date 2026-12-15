@@ -29,10 +29,8 @@
 \title{Pemodelan dan Simulasi Pengosongan Air pada Tangki Silinder Berdasarkan Hukum Torricelli dan Persamaan Kontinuitas Menggunakan Python}
 
 \author{%
-\IEEEauthorblockN{Ridho Achmad Rasyid Lutvianto\IEEEauthorrefmark{1} dan Adit Darma Rezky Yulianto\IEEEauthorrefmark{2}}%
-\IEEEauthorblockA{Departemen Teknik Instrumentasi, Fakultas Vokasi, Institut Teknologi Sepuluh Nopember, Surabaya, Indonesia\\
-\IEEEauthorrefmark{1}NRP 2042261014 \quad
-\IEEEauthorrefmark{2}NRP 2042261023\\
+\IEEEauthorblockN{Ridho Achmad Rasyid Lutvianto \IEEEauthorrefmark{1}NRP:2042261014 \\\IEEEauthorrefmark{1}Adit Darma Rezky Yulianto\IEEEauthorrefmark{2}NRP:2042261023\IEEEauthorrefmark{2}}%
+\IEEEauthorblockA{Departemen Teknik Instrumentasi, Fakultas Vokasi, Institut Teknologi Sepuluh Nopember, Surabaya, Indonesia\\\\
 Mata Kuliah Fisika Terapan\\
 Dosen Pengampu: Ahmad Radhy, S.Si., M.Si.}%
 }
@@ -75,7 +73,7 @@ Skema konseptual sistem ditunjukkan pada Gambar~\ref{fig:skema}.
 
 \begin{figure}[!htbp]
 \centering
-\includegraphics[width=0.52\textwidth]{figures/skema_tangki.pdf}
+\includegraphics[width=0.52\textwidth]{skema_tangki.jpg}
 \caption{Skema konseptual tangki silinder terbuka dengan orifis pada bagian bawah. Tinggi $h(t)$ diukur dari pusat orifis ke permukaan bebas.}
 \label{fig:skema}
 \end{figure}
@@ -230,7 +228,7 @@ Untuk kondisi acuan, luas tangki adalah $7,0686\times10^{-2}$ m$^2$ dan luas ori
 
 \begin{figure}[!htbp]
 \centering
-\includegraphics[width=0.82\textwidth]{figures/grafik_1_ketinggian_vs_waktu.pdf}
+\includegraphics[width=0.82\textwidth]{grafik_1_ketinggian_vs_waktu.jpg}
 \caption{Ketinggian air terhadap waktu pada kondisi acuan. Kurva memperlihatkan solusi analitis serta pendekatan Euler dan RK4 pada domain perbandingan numerik.}
 \label{fig:height}
 \end{figure}
@@ -259,7 +257,7 @@ Kecepatan ideal awal tidak berubah karena tinggi awal tetap. Sebaliknya, debit m
 
 \begin{figure}[!htbp]
 \centering
-\includegraphics[width=0.78\textwidth]{figures/grafik_3_sensitivitas_diameter.pdf}
+\includegraphics[width=0.78\textwidth]{grafik_3_sensitivitas_diameter.jpg}
 \caption{Pengaruh diameter orifis terhadap debit awal dan waktu pengosongan.}
 \label{fig:diameter}
 \end{figure}
@@ -286,7 +284,7 @@ Peningkatan tinggi awal menyebabkan tekanan hidrostatik, kecepatan awal, dan deb
 
 \begin{figure}[!htbp]
 \centering
-\includegraphics[width=0.78\textwidth]{figures/grafik_4_sensitivitas_head_awal.pdf}
+\includegraphics[width=0.78\textwidth]{grafik_4_sensitivitas_head_awal.jpg}
 \caption{Pengaruh ketinggian awal terhadap debit awal dan waktu pengosongan.}
 \label{fig:head}
 \end{figure}
@@ -295,7 +293,7 @@ Peningkatan tinggi awal menyebabkan tekanan hidrostatik, kecepatan awal, dan deb
 Debit pada setiap saat dihitung dari Persamaan~(\ref{eq:discharge}). Karena $Q(t)\propto\sqrt{h(t)}$, debit menurun sepanjang pengosongan dan mendekati nol ketika $h$ mendekati nol. Gambar~\ref{fig:flow} memperlihatkan karakteristik tersebut.
 \begin{figure}[!htbp]
 \centering
-\includegraphics[width=0.78\textwidth]{figures/grafik_2_debit_vs_waktu.pdf}
+\includegraphics[width=0.78\textwidth]{grafik_2_debit_vs_waktu.jpg}
 \caption{Perubahan debit aliran terhadap waktu pada kondisi acuan.}
 \label{fig:flow}
 \end{figure}
@@ -307,7 +305,7 @@ Hasil tersebut menunjukkan bahwa alur sensor virtual dan regresi mampu memulihka
 
 \begin{figure}[!htbp]
 \centering
-\includegraphics[width=0.78\textwidth]{figures/grafik_5_regresi_sensor_virtual.pdf}
+\includegraphics[width=0.78\textwidth]{grafik_5_regresi_sensor_virtual.jpg}
 \caption{Linearisasi $\sqrt h$ terhadap waktu dari pembacaan sensor level virtual dan regresi rata-rata.}
 \label{fig:regression}
 \end{figure}
@@ -315,7 +313,7 @@ Hasil tersebut menunjukkan bahwa alur sensor virtual dan regresi mampu memulihka
 Residual regresi run pertama ditunjukkan pada Gambar~\ref{fig:residual}. Residual tersebar di sekitar nol dan tidak menunjukkan pola lengkung besar yang dominan pada rentang regresi yang dipilih. Walaupun demikian, sebaran residual tetap berasal dari model derau virtual yang sederhana.
 \begin{figure}[!htbp]
 \centering
-\includegraphics[width=0.78\textwidth]{figures/grafik_7_residual_sensor_virtual.pdf}
+\includegraphics[width=0.78\textwidth]{grafik_7_residual_sensor_virtual.jpg}
 \caption{Residual regresi sensor level virtual pada run pertama.}
 \label{fig:residual}
 \end{figure}
@@ -343,7 +341,7 @@ $\Delta t$ (s) & Galat Euler (mm) & Orde Euler & Galat RK4 (mm) & Orde RK4 \\
 
 \begin{figure}[!htbp]
 \centering
-\includegraphics[width=0.78\textwidth]{figures/grafik_6_konvergensi.pdf}
+\includegraphics[width=0.78\textwidth]{grafik_6_konvergensi.jpg}
 \caption{Konvergensi galat maksimum Euler dan RK4 terhadap langkah waktu.}
 \label{fig:convergence}
 \end{figure}
