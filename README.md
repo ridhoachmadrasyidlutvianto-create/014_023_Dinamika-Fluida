@@ -18,8 +18,7 @@ Repository ini berisi **laporan dinamika fluida yang berdiri sendiri**. Laporan 
 
 Mempelajari mekanika fluida melalui fenomena pengosongan air dari tangki silinder vertikal terbuka dengan satu orifis pada bagian bawah. Model utama menghubungkan tekanan hidrostatika, Bernoulli, Hukum Torricelli, persamaan kontinuitas, dan persamaan diferensial pengosongan.
 
-**Jenis penelitian:** pemodelan matematis dan simulasi numerik. Angka pada tabel dan grafik merupakan hasil simulasi Python dan sensor virtual; bukan hasil eksperimen fisik kelompok. Dataset eksperimen sekunder tidak digunakan sebagai data utama.
-
+**Jenis penelitian:** pemodelan matematis dan simulasi numerik. Angka pada tabel dan grafik merupakan hasil simulasi Python dan sensor virtual.
 ## Struktur repository
 
 ```text
